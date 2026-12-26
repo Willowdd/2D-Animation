@@ -7,3 +7,5 @@ Simple 2D animation made in C++ using SDL2.
 To compile the code using the Makefile:
 - Make sure to have `gcc` installed.
 - Download all SDL2 libraries listed and put the `include` and `lib` folders in a folder named `src`, on the same directory as the other files.
+- Add a SDL2_ttf and all of its libraries the same way the others are added.
+- Sound can be added by making an audio folder in the same directory as the other files and add an audio file inside that folder (make sure it's in the .wav format).
